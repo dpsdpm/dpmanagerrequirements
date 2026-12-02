@@ -23,7 +23,7 @@ For the DPManager .NET web application, you must register an application in Micr
 > - Name of the customer
 > - Instance abbreviation
 > 
-> The URI should have have this format: `https://{instance_dpmanager_app_domain}/auth`
+> The URI should have have this format: `https://{instance_dpmanager_app_domain}/signin-oidc`
 
 ## B. Configure API permissions
 

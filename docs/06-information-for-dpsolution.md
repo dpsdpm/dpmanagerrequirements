@@ -36,16 +36,16 @@ You can use this [Excel](../assets/OnboardingWorkbook.20261101.xlsx) workbook to
 
 It is important to inform the information of the service principals that should be already registered in Entra ID.
 
-| Parameter            | Source                                                                                                                    | Value |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------- | ----- |
-| DPMAdmins            | [Security Group names](./02-Environment-Tasks/02-01-Environemnt-names.md#dpmanager-and-roles-and-entraid-security-groups) |       |
-| DPMMDataAdmin        | [Security Group names](./02-Environment-Tasks/02-01-Environemnt-names.md#dpmanager-and-roles-and-entraid-security-groups) |       |
-| DPMUsers             | [Security Group names](./02-Environment-Tasks/02-01-Environemnt-names.md#dpmanager-and-roles-and-entraid-security-groups) |       |
-| DPMTutorialUsers     | [Security Group names](./02-Environment-Tasks/02-01-Environemnt-names.md#dpmanager-and-roles-and-entraid-security-groups) |       |
-| DeploymentUser       | [Security Group names](./02-Environment-Tasks/02-01-Environemnt-names.md#dpmanager-and-roles-and-entraid-security-groups) |       |
-| DeploymentAdmin      | [Security Group names](./02-Environment-Tasks/02-01-Environemnt-names.md#dpmanager-and-roles-and-entraid-security-groups) |       |
-| AzLoadMasterViewer   | [Security Group names](./02-Environment-Tasks/02-01-Environemnt-names.md#dpmanager-and-roles-and-entraid-security-groups) |       |
-| AzLoadMasterExecuter | [Security Group names](./02-Environment-Tasks/02-01-Environemnt-names.md#dpmanager-and-roles-and-entraid-security-groups) |       |
+| Parameter            | Source                                                                                                             | Value |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------ | ----- |
+| DPMAdmins            | [Security Group GUID](./02-Environment-Tasks/02-04-EntraID-howto-create-security-group.md#get-security-group-guid) |       |
+| DPMMDataAdmin        | [Security Group GUID](./02-Environment-Tasks/02-04-EntraID-howto-create-security-group.md#get-security-group-guid) |       |
+| DPMUsers             | [Security Group GUID](./02-Environment-Tasks/02-04-EntraID-howto-create-security-group.md#get-security-group-guid) |       |
+| DPMTutorialUsers     | [Security Group GUID](./02-Environment-Tasks/02-04-EntraID-howto-create-security-group.md#get-security-group-guid) |       |
+| DeploymentUser       | [Security Group GUID](./02-Environment-Tasks/02-04-EntraID-howto-create-security-group.md#get-security-group-guid) |       |
+| DeploymentAdmin      | [Security Group GUID](./02-Environment-Tasks/02-04-EntraID-howto-create-security-group.md#get-security-group-guid) |       |
+| AzLoadMasterViewer   | [Security Group GUID](./02-Environment-Tasks/02-04-EntraID-howto-create-security-group.md#get-security-group-guid) |       |
+| AzLoadMasterExecuter | [Security Group GUID](./02-Environment-Tasks/02-04-EntraID-howto-create-security-group.md#get-security-group-guid) |       |
 
 ## Microsoft Fabric
 

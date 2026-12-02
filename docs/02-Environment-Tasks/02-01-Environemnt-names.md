@@ -66,6 +66,8 @@ The following table helps you define the names for these security groups:
 To create all these Security Groups, follow the steps in [Create Security Groups](02-04-EntraID-howto-create-security-group.md)
 
 
+> **IMPORTANT** when a group is created, it is important to note the GUID of this group. DPSolutions team would require this.
+
 
 
 

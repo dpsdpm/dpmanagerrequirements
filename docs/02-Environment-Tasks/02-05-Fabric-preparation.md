@@ -6,9 +6,9 @@ This document guides you through preparing Microsoft Fabric for a new environmen
 
 ## 1. Create workspace
 
-Create the workspace where all objects will be deployed. Select the appropriate Fabric Capacity that matches the Azure Zone defined in [Customer naming convention](01-Tenant-naming-rule.md#customer-naming-convention).
+Create the workspace where all objects will be deployed. Select the appropriate Fabric Capacity that matches the Azure Zone defined in [Customer naming convention](../01-Initial-Tasks/01-01-Tenant-naming-rule.md).
 
-The workspace name has been defined in [Fabric object names](02-Environemnt-names.md#fabric-object-names).
+The workspace name has been defined in [Fabric object names](../02-Environment-Tasks/02-01-Environemnt-names.md#fabric-object-names).
 
 > Save and store the GUID of this workspace.
 
@@ -20,7 +20,7 @@ Configure the Fabric Capacity for the workspace.
 
 ### 1.b Add access
 
-Add the Loadmaster service principal with the `Contributor` role. The Loadmaster service principal name is defined in [Service principal names](02-Environemnt-names.md#service-principal-names).
+Add the Loadmaster service principal with the `Contributor` role. The Loadmaster service principal name is defined in [Service principal names](../02-Environment-Tasks/02-01-Environemnt-names.md#entra-id-object-names).
 
 Also add your consultant users as `Contributor`.
 
