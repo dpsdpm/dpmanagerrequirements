@@ -59,8 +59,8 @@ It is important to inform the information of the service principals that should 
 | FABRIC_DB_CONNECTION_ID        | [SQL Database connection ID](./01-Initial-Tasks/01-02-tasks-shared.md#2a-create-connection-to-fabric-sql-databases) |       |
 | FABRIC_DB_BIMAN_NAME           | [Fabric object names](./02-Environment-Tasks/02-01-Environemnt-names.md#fabric-object-names)                        |       |
 | FABRIC_DB_BIMAN_ID             | [SQL database creation](./02-Environment-Tasks/02-05-Fabric-preparation.md#4-create-databases)                      |       |
-| FABRIC_DB_BIMAN_CSTRING        | [Get SQL connection string](./02-Environment-Tasks/02-05-Fabric-preparation.md#4c-get-connection-string)            |       |
+| FABRIC_DB_BIMAN_CSTRING        | [Get SQL connection string](./02-Environment-Tasks/02-05-Fabric-preparation.md#4d-get-connection-string)            |       |
 | FABRIC_DB_LOADMASTER_NAME      | [Fabric object names](./02-Environment-Tasks/02-01-Environemnt-names.md#fabric-object-names)                        |       |
 | FABRIC_DB_LOADMASTER_ID        | [SQL database creation](./02-Environment-Tasks/02-05-Fabric-preparation.md#4-create-databases)                      |       |
-| FABRIC_DB_LOADMASTER_CSTRING   | [Get SQL connection string](./02-Environment-Tasks/02-05-Fabric-preparation.md#4c-get-connection-string)            |       |
-| FABRIC_DB_DPMU_CSTRING         | [Get SQL connection string](./02-Environment-Tasks/02-05-Fabric-preparation.md#4c-get-connection-string)            |       |
+| FABRIC_DB_LOADMASTER_CSTRING   | [Get SQL connection string](./02-Environment-Tasks/02-05-Fabric-preparation.md#4d-get-connection-string)            |       |
+| FABRIC_DB_DPMU_CSTRING         | [Get SQL connection string](./02-Environment-Tasks/02-05-Fabric-preparation.md#4d-get-connection-string)            |       |

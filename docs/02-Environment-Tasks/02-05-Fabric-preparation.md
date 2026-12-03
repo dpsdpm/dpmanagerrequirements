@@ -67,7 +67,23 @@ ALTER ROLE db_owner  ADD MEMBER [{app-loadmaster-name}];
 GO
 ```
 
-### 4.c Get connection string
+
+### 4.c Update the computer size
+
+After database creation, it is highly recommended to decrease the **Compute** size for the database.
+
+![Get connection string](../../assets/image_fabric_010.jpg)
+
+You can follow these recommendations:
+
+| database   | Compute Max vCore limit |
+| ---------- | ----------------------- |
+| dpmu       | 2vCores                 |
+| biman      | 2vCores                 |
+| loadmaster | 4vCores                 |
+
+
+### 4.d Get connection string
 
 After database creation, obtain the connection string needed for the deployment process. In Fabric, enter each database and navigate to settings.
 
