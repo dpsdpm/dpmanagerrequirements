@@ -19,10 +19,12 @@ Complete all customer-owned decisions and prerequisites, and provide the request
 ## Table of Contents
 
 ### Initial Tasks
+
 - [Tenant naming rule](./docs/01-Initial-Tasks/01-01-Tenant-naming-rule.md)
 - [Tasks shared](./docs/01-Initial-Tasks/01-02-tasks-shared.md)
 
 ### Environment Tasks
+
 - [Environment names](./docs/02-Environment-Tasks/02-01-Environemnt-names.md)
 - [EntraID - How to DPManager app](./docs/02-Environment-Tasks/02-02-EntraID-howto-dpmanager-app.md)
 - [EntraID - How to LoadMaster app](./docs/02-Environment-Tasks/02-03-EntraID-howto-loadmaster-app.md)
@@ -30,5 +32,11 @@ Complete all customer-owned decisions and prerequisites, and provide the request
 - [Fabric preparation](./docs/02-Environment-Tasks/02-05-Fabric-preparation.md)
 
 ### Information for DPSolution
-- [Information for DPSolution](./docs/06-information-for-dpsolution.md)
+
+- [Information for DPSolution](./docs/03-information-for-dpsolutions/03-01-information-for-dpsolutions.md)
+
+### Information for DPSolution
+
+- [Update DPManager License](./docs/04-tasks-after-deployment/04-01-Update-DPManager-License.md)
+- [Update Security Groups](./docs/04-tasks-after-deployment/04-02-Update-Security-Groups.md)
 

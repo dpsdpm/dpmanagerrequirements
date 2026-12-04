@@ -8,16 +8,18 @@ You can use this [Excel](../assets/OnboardingWorkbook.20261101.xlsx) workbook to
 
 ## Customer and Environment
 
-| Parameter                 | Description              | Source                                                                              | Value |
-| ------------------------- | ------------------------ | --------------------------------------------------------------------------------------- | ----- |
-| DPM_CUSTOMER_NAME         | Customer name            | [General names](./01-Initial-Tasks/01-01-Tenant-naming-rule.md#general-names)           |       |
-| DPM_CUSTOMER_ABBREVIATION | Customer abbreviation    | [General names](./01-Initial-Tasks/01-01-Tenant-naming-rule.md#general-names)           |       |
-| DPM_AZURE_LOCATION        | Azure region             | [General names](./01-Initial-Tasks/01-01-Tenant-naming-rule.md#general-names)           |       |
-| DPM_CUSTOMER_DOMAIN       | Main domain              | Home page of EntraID                                                                    |       |
-| DPM_CUSTOMER_TENANT_ID    | Tenant ID                | [General names](./01-Initial-Tasks/01-01-Tenant-naming-rule.md#general-names)           |       |
-| DPM_INSTANCE_NAME         | Environment name         | [Environment names](./02-Environment-Tasks/02-01-Environemnt-names.md#enviroment-names) |       |
-| DPM_INSTANCE_ABREVIATION  | Environment abbreviation | [Environment names](./02-Environment-Tasks/02-01-Environemnt-names.md#enviroment-names) |       |
-| DPM_INSTANCE_CODE         | Instance Code            | Data Platform Solutions team                                  |       |
+| Parameter                  | Description                               | Source                                                                                  | Value |
+| -------------------------- | ----------------------------------------- | --------------------------------------------------------------------------------------- | ----- |
+| DPM_CUSTOMER_NAME          | Customer name                             | [General names](./01-Initial-Tasks/01-01-Tenant-naming-rule.md#general-names)           |       |
+| DPM_CUSTOMER_ABBREVIATION  | Customer abbreviation                     | [General names](./01-Initial-Tasks/01-01-Tenant-naming-rule.md#general-names)           |       |
+| DPM_CUSTOMER_CONTACT       | Contact person from Customer              |                                                                                         |       |
+| DPM_CUSTOMER_CONTACT_EMAIL | Email of the contact person from Customer |                                                                                         |       |
+| DPM_AZURE_LOCATION         | Azure region                              | [General names](./01-Initial-Tasks/01-01-Tenant-naming-rule.md#general-names)           |       |
+| DPM_CUSTOMER_DOMAIN        | Main domain                               | Home page of EntraID                                                                    |       |
+| DPM_CUSTOMER_TENANT_ID     | Tenant ID                                 | [General names](./01-Initial-Tasks/01-01-Tenant-naming-rule.md#general-names)           |       |
+| DPM_INSTANCE_NAME          | Environment name                          | [Environment names](./02-Environment-Tasks/02-01-Environemnt-names.md#enviroment-names) |       |
+| DPM_INSTANCE_ABREVIATION   | Environment abbreviation                  | [Environment names](./02-Environment-Tasks/02-01-Environemnt-names.md#enviroment-names) |       |
+| DPM_INSTANCE_CODE          | Instance Code                             | Data Platform Solutions team                                                            |       |
 
 ## Microsoft Entra ID
 
